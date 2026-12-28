@@ -1,7 +1,7 @@
 <a href="https://raianb-dev.github.io/raianb-dev/">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img src="./assets/banner-dark.svg" width="100%" alt="Raian Barbosa, desenvolvedor backend e coordenador de projetos no Grupo IAL Soluções. Abrir versão interativa.">
+    <img src="./assets/banner-dark.svg" width="100%" alt="Raian Barbosa, desenvolvedor backend e coordenador de projetos no Grupo IAL Soluções. Ver mais">
   </picture>
 </a>
 
@@ -18,9 +18,3 @@ Construo APIs REST em Python com Django, Flask e FastAPI.
 ### Tecnologias
 
 `Python` `Django` `Flask` `FastAPI` `Node.js` `PostgreSQL` `SQL Server` `React` `Vue` `Docker` `Linux`
-
-### Experiência
-
-- **Grupo IAL Soluções**, coordenador de projetos e desenvolvedor, desde 2024
-- **Ito1 Technology**, product owner, 2024
-- **Yellows Tech**, analista de desenvolvimento de software, 2022 a 2023
