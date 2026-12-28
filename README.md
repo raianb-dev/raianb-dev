@@ -21,5 +21,5 @@ Construo APIs REST em Python com Django, Flask e FastAPI.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/term-light.svg">
-  <img src="./assets/term-dark.svg" width="100%" alt="Terminal: curl /raian responde 200 OK com a stack Python, Django, Flask e FastAPI e foco em APIs REST">
+  <img src="./assets/console-dark.svg" width="100%" alt="Terminal: curl /raian responde 200 OK com a stack Python, Django, Flask e FastAPI e foco em APIs REST">
 </picture>
