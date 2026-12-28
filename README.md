@@ -1,7 +1,7 @@
 <a href="https://raianb-dev.github.io/raianb-dev/">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img src="./assets/banner-dark.svg" width="100%" alt="Raian Barbosa, desenvolvedor backend e coordenador de projetos no Grupo IAL Soluções. Ver mais">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-light.svg">
+    <img src="./assets/contrib-dark.svg" width="100%" alt="Raian Barbosa, desenvolvedor backend e coordenador de projetos no Grupo IAL Soluções. Ver mais">
   </picture>
 </a>
 
@@ -18,3 +18,8 @@ Construo APIs REST em Python com Django, Flask e FastAPI.
 ### Tecnologias
 
 `Python` `Django` `Flask` `FastAPI` `Node.js` `PostgreSQL` `SQL Server` `React` `Vue` `Docker` `Linux`
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
+  <img src="./assets/terminal-dark.svg" width="100%" alt="Terminal: curl /raian responde 200 OK com a stack Python, Django, Flask e FastAPI e foco em APIs REST">
+</picture>
