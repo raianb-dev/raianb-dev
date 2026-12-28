@@ -20,6 +20,6 @@ Construo APIs REST em Python com Django, Flask e FastAPI.
 `Python` `Django` `Flask` `FastAPI` `Node.js` `PostgreSQL` `SQL Server` `React` `Vue` `Docker` `Linux`
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
-  <img src="./assets/terminal-dark.svg" width="100%" alt="Terminal: curl /raian responde 200 OK com a stack Python, Django, Flask e FastAPI e foco em APIs REST">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/term-light.svg">
+  <img src="./assets/term-dark.svg" width="100%" alt="Terminal: curl /raian responde 200 OK com a stack Python, Django, Flask e FastAPI e foco em APIs REST">
 </picture>
