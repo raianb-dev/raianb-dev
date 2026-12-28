@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+<title id="t">Raian Barbosa, desenvolvedor backend</title>
+<desc id="d">Uma requisição sai do cliente, passa por rota, autenticação e dados, e volta como resposta 200.</desc>
+<style>
+text{font-family:"Segoe UI",Helvetica,Arial,sans-serif;fill:#fff}
+.n{font-size:92px;font-weight:800;letter-spacing:-3px}
+.s{font-size:30px;fill:#D5E5F5}
+.l{font-size:22px;fill:#D5E5F5}
+.f{font-size:30px;font-weight:700;fill:#FFD043;opacity:0;animation:f 9s infinite}
+.f2{animation-delay:3s}.f3{animation-delay:6s}
+@keyframes f{0%{opacity:0}4%,30%{opacity:1}34%,100%{opacity:0}}
+.ok{opacity:0;animation:ok 6s infinite}
+@keyframes ok{0%,84%{opacity:0}88%,97%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.f,.ok{animation:none}.f1,.ok{opacity:1}.p{display:none}}
+</style>
+<rect width="1200" height="420" rx="14" fill="#1D4F86"/>
+<text class="n" x="60" y="136">Raian Barbosa</text>
+<text class="s" x="64" y="194">Desenvolvedor backend. Construo APIs REST com</text>
+<text class="f f1" x="64" y="194"><tspan style="fill:none;font-weight:400">Desenvolvedor backend. Construo APIs REST com </tspan>Django</text><text class="f f2" x="64" y="194"><tspan style="fill:none;font-weight:400">Desenvolvedor backend. Construo APIs REST com </tspan>Flask</text><text class="f f3" x="64" y="194"><tspan style="fill:none;font-weight:400">Desenvolvedor backend. Construo APIs REST com </tspan>FastAPI</text>
+<path d="M90 310H1110" stroke="#7FA9D3" stroke-width="4"/>
+<g fill="#1D4F86" stroke="#fff" stroke-width="4"><circle cx="90" cy="310" r="15"/><circle cx="430" cy="310" r="15"/><circle cx="770" cy="310" r="15"/><circle cx="1110" cy="310" r="15"/></g>
+<g class="l"><text class="l" x="74" y="362">Cliente</text><text class="l" x="430" y="362" text-anchor="middle">Rota</text><text class="l" x="770" y="362" text-anchor="middle">Autenticação</text><text class="l" x="1126" y="362" text-anchor="end">Dados</text></g>
+<g class="p"><rect x="-17" y="-11" width="34" height="22" rx="4" fill="#FFD043"/>
+<animateMotion dur="6s" repeatCount="indefinite" calcMode="spline" keyPoints="0;.333;.333;.667;.667;1;1;0;0" keyTimes="0;.12;.17;.29;.34;.46;.54;.84;1" keySplines=".5 0 .3 1;0 0 1 1;.5 0 .3 1;0 0 1 1;.5 0 .3 1;0 0 1 1;.5 0 .3 1;0 0 1 1" path="M90 310H1110"/></g>
+<text class="ok" x="74" y="274" style="font-size:24px;font-weight:700;fill:#FFD043">200 OK</text>
+</svg>
